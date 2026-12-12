@@ -1,6 +1,6 @@
 // Guarda o app para abrir rápido e sem internet. Os dados vêm sempre do Supabase.
-const CACHE = 'ma-v1';
-const SHELL = ['./', 'index.html', 'config.js', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png'];
+const CACHE = 'ma-v2';
+const SHELL = ['./', 'index.html', 'config.js', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png'];
 const LIB = 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.119.2/dist/umd/supabase.js';
 
 self.addEventListener('install', e => {

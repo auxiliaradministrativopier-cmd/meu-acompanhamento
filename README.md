@@ -15,15 +15,15 @@ Funciona no navegador e pode ser instalado no celular como um app. Os dados fica
 |---|---|
 | `index.html` | O app inteiro (tela, estilos e lógica) |
 | `config.js` | URL e chave pública do projeto Supabase |
-| `supabase/schema.sql` | Cria a tabela e as regras de segurança no Supabase |
-| `manifest.webmanifest`, `sw.js`, `icons/` | Permitem instalar o app no celular e abri-lo sem internet |
+| `schema.sql` | Cria a tabela e as regras de segurança no Supabase |
+| `manifest.webmanifest`, `sw.js` e os ícones `.png` | Permitem instalar o app no celular e abri-lo sem internet |
 
 ## Como colocar no ar
 
 ### 1. Supabase (banco de dados e login)
 
 1. Crie um projeto em [supabase.com](https://supabase.com). A região *South America (São Paulo)* é a mais próxima.
-2. Abra **SQL Editor → New query**, cole todo o conteúdo de `supabase/schema.sql` e clique em **Run**.
+2. Abra **SQL Editor → New query**, cole todo o conteúdo de `schema.sql` e clique em **Run**.
 3. Em **Authentication → URL Configuration**, coloque em *Site URL* o endereço do app:
    `https://auxiliaradministrativopier-cmd.github.io/meu-acompanhamento/`
 4. Em **Project Settings → API** (ou *API Keys*), copie a **Project URL** e a chave pública (**anon** ou **publishable**).
